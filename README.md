@@ -1,6 +1,8 @@
+
+
 # Wedding RSVP
 
-This is a static wedding website for RSVP for my wedding. As a good software developer, I took this as a challenge to pick up new skills, libraries, frameworks, and open source this for future developer groom. 😉
+This is a static wedding website for RSVP for my wedding. As a good software developer, I took this as a challenge to pick up new skills, libraries, frameworks, and open source this for future developers. 😉
 
 # Things I Learn & Use
 
